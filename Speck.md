@@ -28,5 +28,4 @@ We further enhance the oEmbed protocol with the following fields:
 |  long_live_url  |    no    | string  | A canonical url for long lived IDs.                           |
 |     citation    |    yes   |  string | A full source citation.                                       |
 |    collection   |    no    |  string | Collection of this source.                                    |
-| record_contains |    yes   |  array  | An array of the following types: `transcript, media, persona` |
-|     premium     |    yes   | boolean | If this source is behind a pay wall or not.                   |
+| record_contains |    no   |  array  | An array of the following types: `transcript, media, persona` |
