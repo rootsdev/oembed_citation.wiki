@@ -5,6 +5,7 @@ Embed the following to each page which supports oembed using this speck.
 
 # Format
 We follow the base oEmbed requirements as outlined here.
+
 |        Key       | Required |  Type  |                                                                                                    Description                                                                                                   |
 |:----------------:|:--------:|:------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |       type       |    yes   | string | The resource type. Valid values, along with value-specific parameters, are described below.                                                                                                                      |
@@ -18,10 +19,5 @@ We follow the base oEmbed requirements as outlined here.
 |   thumbnail_url  |    no    | string | A URL to a thumbnail image representing the resource. The thumbnail must respect any maxwidth and maxheight parameters. If this parameter is present, thumbnail_width and thumbnail_height must also be present. |
 | thumbnail_width  |    no    | string | The width of the optional thumbnail. If this parameter is present, thumbnail_url and thumbnail_height must also be present.                                                                                      |
 | thumbnail_height |    no    | string | The height of the optional thumbnail. If this parameter is present, thumbnail_url and thumbnail_width must also be present.                                                                                      |
-|                  |          |        |                                                                                                                                                                                                                  |
-|                  |          |        |                                                                                                                                                                                                                  |
-|                  |          |        |                                                                                                                                                                                                                  |
-|                  |          |        |                                                                                                                                                                                                                  |
-|                  |          |        |                                                                                                                                                                                                                  |
 
 We further enhance the oembed protocol with the following fields:
