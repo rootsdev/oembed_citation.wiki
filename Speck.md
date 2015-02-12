@@ -21,6 +21,7 @@ We follow the base oEmbed requirements as outlined here.
 | thumbnail_height |    no    | string | The height of the optional thumbnail. If this parameter is present, thumbnail_url and thumbnail_width must also be present.                                                                                      |
 
 We further enhance the oEmbed protocol with the following fields:
+
 |       Key       | Required |   Type  |                          Description                          |
 |:---------------:|:--------:|:-------:|:-------------------------------------------------------------:|
 |       url       |    no    |  string | Return the preferred URL for this source.                     |
