@@ -24,7 +24,7 @@ We further enhance the oEmbed protocol with the following fields:
 
 |       Key       | Required |   Type  |                          Description                          |
 |:---------------:|:--------:|:-------:|:-------------------------------------------------------------:|
-|       url       |    no    |  string | Return the preferred URL for this source.                     |
+|       url       |    yes    |  string | Return the preferred URL for this source.                     |
 |  long_live_url  |    no    | string  | A canonical url for long lived IDs.                           |
 |     citation    |    yes   |  string | A full source citation.                                       |
 |    collection   |    no    |  string | Collection of this source.                                    |
