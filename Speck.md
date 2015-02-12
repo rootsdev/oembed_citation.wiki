@@ -8,7 +8,7 @@ We follow the base oEmbed requirements as outlined here.
 
 |        Key       | Required |  Type  |                                                                                                    Description                                                                                                   |
 |:----------------:|:--------:|:------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|       type       |    yes   | string | The resource type. Valid values, along with value-specific parameters, are described below.                                                                                                                      |
+|       type       |    yes   | string | The resource type. Valid values, along with value-specific parameters, are described below. We strongly suggest using the `rich` type.                                                                                                                      |
 |      version     |    yes   | string | The oEmbed version number. This must be 1.0.                                                                                                                                                                     |
 |       title      |    yes   | string | A text title, describing the resource.                                                                                                                                                                           |
 |    author_name   |    no    | string | The name of the author/owner of the resource.                                                                                                                                                                    |
@@ -20,4 +20,12 @@ We follow the base oEmbed requirements as outlined here.
 | thumbnail_width  |    no    | string | The width of the optional thumbnail. If this parameter is present, thumbnail_url and thumbnail_height must also be present.                                                                                      |
 | thumbnail_height |    no    | string | The height of the optional thumbnail. If this parameter is present, thumbnail_url and thumbnail_width must also be present.                                                                                      |
 
-We further enhance the oembed protocol with the following fields:
+We further enhance the oEmbed protocol with the following fields:
+|       Key       | Required |   Type  |                          Description                          |
+|:---------------:|:--------:|:-------:|:-------------------------------------------------------------:|
+|       url       |    no    |  string | Return the preferred URL for this source.                     |
+|  long_live_url  |    no    | string  | A canonical url for long lived IDs.                           |
+|     citation    |    yes   |  string | A full source citation.                                       |
+|    collection   |    no    |  string | Collection of this source.                                    |
+| record_contains |    yes   |  array  | An array of the following types: `transcript, media, persona` |
+|     premium     |    yes   | boolean | If this source is behind a pay wall or not.                   |
